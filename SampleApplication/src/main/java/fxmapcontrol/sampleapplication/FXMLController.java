@@ -51,6 +51,8 @@ public class FXMLController implements Initializable {
     @FXML
     private CheckBox seamarksCheckBox;
     @FXML
+    private CheckBox graticuleCheckBox;
+    @FXML
     private ComboBox mapLayerComboBox;
     @FXML
     private ComboBox projectionComboBox;
@@ -173,6 +175,15 @@ public class FXMLController implements Initializable {
                 map.getChildren().remove(mapLayer);
             }
         });
+
+//        mapGraticule.visibleProperty().bind(graticuleCheckBox.selectedProperty());
+
+//        graticuleCheckBox.setSelected(true);
+//        graticuleCheckBox.selectedProperty().addListener((observable, oldValue, newValue) -> {
+//            mapGraticule.setVisible(newValue);
+//        });
+
+        graticuleCheckBox.selectedProperty().bindBidirectional(mapGraticule.visibleProperty());
 
         MapProjection[] projections = new MapProjection[]{
                 new WebMercatorProjection(),

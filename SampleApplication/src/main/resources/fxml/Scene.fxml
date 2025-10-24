@@ -28,6 +28,7 @@
             <Slider fx:id="zoomSlider" min="1" max="20" value="9"/>
             <Slider fx:id="headingSlider" max="360"/>
             <CheckBox fx:id="seamarksCheckBox" text="Seamarks"/>
+            <CheckBox fx:id="graticuleCheckBox" text="Show Graticule"/>
             <ComboBox fx:id="mapLayerComboBox">
                 <items> 
                     <FXCollections fx:factory="observableArrayList"> 
